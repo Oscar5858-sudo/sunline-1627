@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>SUNLINE - good news in 3D</title>
+<meta name='description' content='A 3D scrollytelling feed of good news. Scroll the light.'>
+<meta property='og:type' content='website'>
+<meta property='og:title' content='SUNLINE - good news in 3D'>
+<meta property='og:description' content='A 3D scrollytelling feed of good news. Scroll the light.'>
+<meta property='og:url' content='https://oscar5858-sudo.github.io/sunline-1627/'>
+<meta property='og:image' content='https://oscar5858-sudo.github.io/sunline-1627/og.png'>
+<meta name='twitter:card' content='summary_large_image'>
+<meta name='twitter:image' content='https://oscar5858-sudo.github.io/sunline-1627/og.png'>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:#0b0b14;color:#fff;font-family:system-ui,sans-serif;line-height:1.5}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;background:#ffc34d;transform:scaleX(0);transform-origin:left;z-index:20}
+header{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:14px 18px;z-index:10}
+.logo{color:#fff;font-weight:800;letter-spacing:.2em;text-decoration:none}
+nav{display:flex;gap:8px}
+.btn{background:#ffc34d;color:#1a1a24;border:0;border-radius:999px;padding:9px 16px;font-weight:700;text-decoration:none;cursor:pointer;font-size:14px}
+.btn.ghost{background:rgba(255,255,255,.14);color:#fff}
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px}
+.hero h1{font-size:clamp(44px,14vw,120px);letter-spacing:.12em;margin:0}
+.hint{margin-top:40px;opacity:.6}
+.meta{opacity:.7;font-size:13px;margin:0 0 6px}
+.feed{max-width:680px;margin:0 auto;padding:0 18px 80px}
+.card{background:rgba(20,20,34,.74);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:20px;margin-bottom:28vh;opacity:0;transform:translateY(40px);transition:opacity .6s,transform .6s}
+.card.in{opacity:1;transform:none}
+.card h3{margin:0 0 8px;font-size:22px}
+.empty{text-align:center;opacity:.8}
+dialog{max-width:560px;width:calc(100% - 32px);background:#14141f;color:#fff;border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:24px}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+.x{position:absolute;top:10px;right:14px;background:none;border:0;color:#fff;font-size:20px;cursor:pointer}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+label{display:block;margin:12px 0;font-size:14px}
+input,textarea{display:block;width:100%;margin-top:6px;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:#0b0b14;color:#fff;font:inherit}
+footer{text-align:center;padding:30px 18px 50px;opacity:.6;font-size:13px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:#fff;color:#111;padding:10px 16px;border-radius:999px;opacity:0;transition:.3s;z-index:30;pointer-events:none}
+#toast.show{opacity:1;transform:translateX(-50%)}
+</style>
+<script type='importmap'>{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script>
+</head>
+<body>
+<div id='bar'></div>
+<canvas id='bg'></canvas>
+<header>
+<a class='logo' href='#top'>SUNLINE</a>
+<nav>
+<button id='openSubmit' class='btn ghost' type='button'>Share a spark</button>
+<a class='btn' href='https://github.com/Oscar5858-sudo/sunline-1627' target='_blank' rel='noopener noreferrer'>GitHub</a>
+</nav>
+</header>
+<main id='top'>
+<section class='hero'>
+<h1>SUNLINE</h1>
+<p>Good news, in 3D. Scroll the light.</p>
+<p id='count' class='meta'></p>
+<p class='hint'>Scroll</p>
+</section>
+<section class='feed'><div id='cards'></div></section>
+</main>
+<footer>Built for poidh bounty #1627. Stories belong to their publishers. MIT licensed.</footer>
+<dialog id='story'>
+<button class='x' id='closeStory' type='button' aria-label='Close'>x</button>
+<div id='storyBody'></div>
+</dialog>
+<dialog id='submit'>
+<button class='x' id='closeSubmit' type='button' aria-label='Close'>x</button>
+<form id='submitForm'>
+<h2>Share a spark</h2>
+<label>Headline<input name='title' required maxlength='140'></label>
+<label>Link<input name='url' type='url' required></label>
+<label>Why it matters<textarea name='note' rows='3' maxlength='400'></textarea></label>
+<button class='btn' type='submit'>Open GitHub issue</button>
+</form>
+</dialog>
+<div id='toast' role='status'></div>
+<script type='module' src='app.js'></script>
+</body>
+</html>
