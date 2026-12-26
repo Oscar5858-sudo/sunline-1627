@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-25T18:29:23.365Z",
+  "updated": "2026-12-26T00:29:05.103Z",
   "stories": [
     {
       "id": "s1",
+      "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
+      "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
+      "source": "Good News Network",
+      "summary": "A tech company recently bought a beat-up 1990 Ford F-350 ambulance, and after the fashion of Top Gear, turned it into Santa's sleigh then used it to collect and deliver Christmas gifts for families in need. Lease End helps drivers make the big decisions at the end of their car le",
+      "date": "2026-12-25T19:00:31.000Z"
+    },
+    {
+      "id": "s2",
       "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
       "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
       "source": "Good News Network",
@@ -10,7 +18,7 @@
       "date": "2026-12-25T16:30:16.000Z"
     },
     {
-      "id": "s2",
+      "id": "s3",
       "title": "17-Year-Old 'Sock Kid' Collects and Donates More than 20,000 Winter Items Over 10 Years",
       "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
       "source": "Good News Network",
@@ -18,20 +26,12 @@
       "date": "2026-12-25T14:00:48.000Z"
     },
     {
-      "id": "s3",
+      "id": "s4",
       "title": "Good News in History, December 25",
       "url": "https://www.goodnewsnetwork.org/events061225/",
       "source": "Good News Network",
       "summary": "This daily column at GNN.org features all the good news, anniversaries and notable birthdays from this day in history—December 25.",
       "date": "2026-12-25T08:00:00.000Z"
-    },
-    {
-      "id": "s4",
-      "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are 'Worth a Detour'",
-      "url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
-      "source": "Good News Network",
-      "summary": "A new pastime is taking root across the world thanks to a software designer who loves old trees. Ancient Trees is an app that lets you see which old or quirky trees are nearby in your area, and which are \"worth a detour,\" as the designer, Hidde Burgmans, always says. He planted t",
-      "date": "2026-12-24T20:00:59.000Z"
     },
     {
       "id": "s5",
